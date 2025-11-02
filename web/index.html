@@ -1,0 +1,21 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCkEfUJYwkVz5orml87xlTK2a5nYzul_fE",
+  authDomain: "social1mediaapp.firebaseapp.com",
+  projectId: "social1mediaapp",
+  storageBucket: "social1mediaapp.firebasestorage.app",
+  messagingSenderId: "1065686742402",
+  appId: "1:1065686742402:web:95f1f551519c094c83cb9b",
+  measurementId: "G-ELSDL60131"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
