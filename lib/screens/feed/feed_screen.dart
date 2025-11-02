@@ -116,7 +116,7 @@ class _FeedScreenState extends State<FeedScreen> {
 
         return RefreshIndicator(
           onRefresh: () async {
-            setState(() {});
+            // The stream will automatically update the UI, so no need for setState
           },
           child: ListView.builder(
             itemCount: posts.length,

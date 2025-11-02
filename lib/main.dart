@@ -52,7 +52,7 @@ class AuthWrapper extends StatelessWidget {
         }
         
         if (snapshot.hasData) {
-          return const SignupScreen();
+          return const FeedScreen();
         }
         
         return const LoginScreen();
